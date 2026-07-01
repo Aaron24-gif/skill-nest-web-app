@@ -1,0 +1,83 @@
+/* Profile Section */
+.profile-section {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.profile-section h2 {
+  color: #343a40;
+  font-size: 1.8rem;
+}
+
+.profile-section p {
+  color: #6c757d;
+}
+
+/* Assigned Jobs Section */
+.assigned-jobs-section,
+.posted-jobs-section {
+  margin-top: 20px;
+}
+
+.assigned-jobs-section h3,
+.posted-jobs-section h3 {
+  font-size: 1.5rem;
+  color: #495057;
+}
+
+.assigned-jobs-section ul,
+.posted-jobs-section ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.assigned-jobs-section li,
+.posted-jobs-section li {
+  background: #ffffff;
+  border: 1px solid #dee2e6;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 10px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.assigned-jobs-section li h4,
+.posted-jobs-section li h4 {
+  color: #212529;
+  font-size: 1.2rem;
+}
+
+.assigned-jobs-section li p,
+.posted-jobs-section li p {
+  color: #495057;
+  margin: 5px 0;
+}
+
+/* General Styling for Sections */
+.assigned-jobs-section,
+.posted-jobs-section {
+  background: #f1f3f5;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.assigned-jobs-section ul,
+.posted-jobs-section ul {
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+/* Responsive Styling */
+@media (max-width: 768px) {
+  .profile-section h2 {
+    font-size: 1.5rem;
+  }
+
+  .assigned-jobs-section ul,
+  .posted-jobs-section ul {
+    max-height: 200px;
+  }
+}

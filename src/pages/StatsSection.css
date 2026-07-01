@@ -1,0 +1,36 @@
+.stats-section {
+    padding: 2rem 1rem;
+    text-align: center;
+    background-color: #f0f8ff;
+  }
+  
+  .stats-section h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #054aa8;
+  }
+  
+  .stats {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+  }
+  
+  .stat {
+    text-align: center;
+    padding: 5rem;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .stat h3 {
+    font-size: 2rem;
+    color: #054aa8;
+  }
+  
+  .stat p {
+    font-size: 1rem;
+    color: #666;
+  }
+  

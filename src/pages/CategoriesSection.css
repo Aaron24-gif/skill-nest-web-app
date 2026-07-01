@@ -1,0 +1,26 @@
+.categories-section {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: #f5f5f5;
+}
+
+.categories-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.category-button {
+  padding: 10px 20px;
+  background-color: #5a3d8a;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.category-button:hover {
+  background-color: #472c73;
+}

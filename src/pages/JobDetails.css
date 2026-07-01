@@ -1,0 +1,47 @@
+.bid-section input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.bid-section button {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.bid-section button:hover {
+  background-color: #45a049;
+}
+
+.bids-section button {
+  background-color: #2196f3;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.bids-section button:hover {
+  background-color: #1976d2;
+}
+.back-button {
+  margin-bottom: 20px;
+  padding: 10px 15px;
+  background-color: #f04e30;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.back-button:hover {
+  background-color: #c03e25;
+}

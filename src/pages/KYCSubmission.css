@@ -1,0 +1,62 @@
+.kyc-container {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+  }
+  
+  .kyc-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .kyc-container form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .kyc-container form div {
+    margin-bottom: 15px;
+  }
+  
+  .kyc-container label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    display: block;
+  }
+  
+  .kyc-container input[type="text"],
+  .kyc-container input[type="file"] {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  
+  .kyc-container button {
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  .kyc-container button:hover {
+    background-color: #0056b3;
+  }
+  
+  .error {
+    color: red;
+    font-weight: bold;
+    text-align: center;
+  }
+  
+  .status {
+    color: green;
+    font-weight: bold;
+    text-align: center;
+  }
+  

@@ -1,0 +1,42 @@
+.cta-section {
+    background-color: #f3f3f3;
+    text-align: center;
+    padding: 50px 20px;
+    margin: 20px 0;
+  }
+  
+  .cta-container h2 {
+    font-size: 36px;
+    font-family: "Sanchez", serif;
+    color: #5a2a82; /* Light purple */
+    margin-bottom: 20px;
+  }
+  
+  .cta-container p {
+    font-size: 16px;
+    font-family: "IBM Plex Sans Devanagari", sans-serif;
+    color: #333;
+    margin-bottom: 30px;
+  }
+  
+  .cta-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+  }
+  
+  .cta-button {
+    padding: 15px 30px;
+    border: 1px solid black;
+    background-color: #5a2a82;
+    color: white;
+    font-family: "IBM Plex Sans Devanagari", sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .cta-button:hover {
+    background-color: #3e2062; /* Darker shade of purple */
+  }
+  

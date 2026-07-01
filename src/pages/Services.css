@@ -1,0 +1,114 @@
+/* Large Fading "S" */
+.fading-s {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translate(-50%, -50%);
+  font-size: 20rem; /* Larger size for the "S" */
+  font-weight: bold;
+  color: rgba(0, 86, 179, 0.05); /* Transparent background blue */
+  opacity: 0;
+  animation: fadeIn 2s ease-out forwards;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.8);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+/* Services Container */
+.services-container {
+  position: relative;
+  padding: 2rem;
+  z-index: 2;
+  text-align: center;
+}
+
+/* Header Section */
+.services-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  color: #054aa8; /* Primary Blue */
+}
+
+.services-header p {
+  color: #6c757d; /* Subtle Gray */
+  font-size: 1rem;
+}
+
+/* Search Bar */
+.services-search {
+  margin: 1rem auto;
+}
+
+.services-search input {
+  width: 80%;
+  padding: 0.8rem;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+/* Services Grid */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Responsive grid */
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+/* Service Card */
+.service-card {
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+  padding: 1rem;
+  text-align: center;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.service-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.service-card h3 {
+  font-size: 1.5rem;
+  color: #333;
+}
+
+.service-card p {
+  font-size: 1rem;
+  color: #666;
+}
+
+.details-btn {
+  background-color: #054aa8;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 5px;
+  margin-top: 0.5rem;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.details-btn:hover {
+  background-color: #04397a;
+}

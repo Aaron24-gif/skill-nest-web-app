@@ -1,0 +1,108 @@
+.hero-section {
+  display: flex;
+  flex-direction: column; /* Stack content vertically */
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(120deg, #007bff, #5a3d8a); /* Gradient background */
+  height: 100vh; /* Full viewport height */
+  width: 100%;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  position: relative;
+  overflow: hidden; /* Prevents overflow issues */
+}
+
+.hero-content {
+  max-width: 800px;
+  margin: 0 auto;
+  z-index: 2;
+}
+
+.hero-content h1 {
+  font-size: 3.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  line-height: 1.2; /* Improved readability */
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3); /* Subtle shadow for better text contrast */
+}
+
+.hero-content p {
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+  line-height: 1.5;
+}
+
+.cta-buttons {
+  margin-bottom: 2rem;
+}
+
+.cta-buttons button {
+  margin: 0 10px;
+  padding: 12px 20px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.explore-btn {
+  background: linear-gradient(90deg, #007bff, #00bfff); /* Gradient button */
+  color: white;
+}
+
+.explore-btn:hover {
+  background: linear-gradient(90deg, #0056b3, #0091cc);
+  transform: scale(1.05); /* Subtle scaling effect */
+}
+
+.post-job-btn {
+  background: linear-gradient(90deg, #4caf50, #81c784); /* Gradient button */
+  color: white;
+}
+
+.post-job-btn:hover {
+  background: linear-gradient(90deg, #388e3c, #66bb6a);
+  transform: scale(1.05); /* Subtle scaling effect */
+}
+
+.skill-icons {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 2rem;
+  flex-wrap: wrap; /* Ensures responsiveness */
+}
+
+.skill-icons .icon {
+  text-align: center;
+}
+
+.skill-icons .icon p {
+  margin-top: 0.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #f0f0f0; /* Subtle text color */
+}
+
+.skill-icons .icon svg {
+  color: #ffffff; /* Icon color consistent with the theme */
+  transition: transform 0.3s ease-in-out, color 0.3s ease-in-out;
+}
+
+.skill-icons .icon svg:hover {
+  transform: scale(1.2);
+  color: #00bfff; /* Accent color for hover effect */
+}
+
+.hero-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(120deg, rgba(0, 123, 255, 0.6), rgba(90, 61, 138, 0.6));
+  z-index: 1;
+}

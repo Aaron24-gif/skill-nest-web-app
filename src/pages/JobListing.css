@@ -1,0 +1,43 @@
+.job-listing {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.job-listing h2 {
+  color: #495057;
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+
+.job-card {
+  background: #ffffff;
+  border: 1px solid #dee2e6;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 10px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.job-card h4 {
+  color: #212529;
+  font-size: 1.2rem;
+}
+
+.job-card p {
+  color: #495057;
+  margin: 5px 0;
+}
+
+.apply-btn {
+  background-color: #007bff;
+  color: #ffffff;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.apply-btn:hover {
+  background-color: #0056b3;
+}

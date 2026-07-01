@@ -1,0 +1,92 @@
+/* Global Styles for Skill Nest Web App */
+
+/* Colors */
+:root {
+    --primary-color: #D8BFD8; /* Light Purple */
+    --secondary-color: #8A2BE2; /* Darker Purple */
+    --background-color: #FFFFFF; /* White */
+    --border-color: #000000; /* Black */
+  }
+  
+  /* General Reset */
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--background-color);
+    font-family: 'IBM Plex Sans Devanagari', sans-serif;
+    line-height: 1.5;
+    color: var(--secondary-color);
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Sanchez', serif;
+    letter-spacing: 0.5px;
+  }
+  
+  h1 {
+    font-size: 36px;
+    line-height: 40px;
+  }
+  
+  /* Smaller Text */
+  p, span, a {
+    font-size: 13px;
+    line-height: 25px;
+    letter-spacing: 0.5px;
+    font-weight: 600; /* Semibold for smaller texts */
+  }
+  
+  /* Buttons */
+  button {
+    font-family: 'IBM Plex Sans Devanagari', sans-serif;
+    font-size: 13px;
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    border: 1px solid var(--border-color);
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+  }
+  
+  button:hover {
+    background-color: var(--secondary-color);
+    color: var(--background-color);
+    transform: scale(1.05);
+  }
+  
+  /* Layouts */
+  .container {
+    margin: 0 auto;
+    padding: 20px;
+    max-width: 1200px;
+    border: 1px solid var(--border-color);
+    background-color: var(--background-color);
+    border-radius: 8px;
+  }
+  
+  /* Forms */
+  input, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+  }
+  
+  input:focus, textarea:focus {
+    outline: none;
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 5px var(--secondary-color);
+  }
+  
+  /* Links */
+  a {
+    text-decoration: none;
+    color: var(--secondary-color);
+  }
+  
+  a:hover {
+    text-decoration: underline;
+  }
+  
